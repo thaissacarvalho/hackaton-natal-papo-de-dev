@@ -46,7 +46,7 @@ Você pode usar um repositório público para seu projeto. Inclua as instruçõe
 | 🥈 2º lugar | R$ 250,00 |
 | 🥉 3º lugar | R$ 150,00 |
 
-Os perfis dos vencedores também serão divulgados para ampliar sua visibilidade. A divulgação dos vencedores e o pagamento estão previstos para **24/12/2026**. O anúncio será feito no Instagram e no grupo de WhatsApp da comunidade.
+Os perfis dos vencedores também serão divulgados para ampliar sua visibilidade. A divulgação dos vencedores e o pagamento estão previstos para **25/12/2026**. O anúncio será feito no Instagram e no grupo de WhatsApp da comunidade.
 
 ## Calendário
 

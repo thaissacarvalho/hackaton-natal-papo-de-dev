@@ -80,7 +80,7 @@ Consulte as [fontes de dados e APIs](docs/desafio.md#fontes-de-dados-e-apis-para
 ## Contato
 
 - E-mail de submissão: **papodedevrj@gmail.com**.
-- [Grupo de WhatsApp](https://chat.whatsapp.com/LWdNtBN8HMyFbySC1fISmg?s=cl&p=a&iam=2).
+- - [Grupo de WhatsApp do Hackathon](https://chat.whatsapp.com/JNm3Rp6aPSmGn3tHKjQ6aI?s=cl&p=a&iam=2), para dúvidas e avisos do evento.
 - [Instagram — @papodedevrjj](https://www.instagram.com/papodedevrjj/).
 
 💙💜 Transforme conhecimento em soluções e tecnologia em impacto social!

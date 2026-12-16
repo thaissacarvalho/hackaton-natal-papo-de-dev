@@ -2,36 +2,37 @@
 
 [← Voltar ao início](../README.md)
 
-Desenvolva um projeto que apresente uma solução ou um novo olhar sobre **Segurança Pública**, de acordo com sua área de atuação.
+Desenvolva um projeto que apresente uma solução ou um novo olhar sobre **Segurança Pública**.
 
-Todas as áreas da tecnologia são bem-vindas. A proposta pode envolver soluções tecnológicas, rebranding ou outras abordagens relacionadas ao desafio. Explique qual problema você escolheu, para quem ele importa e como sua entrega contribui para enfrentá-lo.
+Todas as áreas da tecnologia são bem-vindas, e o formato é livre: você escolhe o que construir, independentemente da sua área de atuação. Explique qual problema você escolheu, para quem ele importa e como sua entrega contribui para enfrentá-lo.
 
 ## O que entregar
 
-O projeto deve estar completo dentro da proposta e da área escolhidas. O formato pode variar:
+O tema é Segurança Pública, mas o formato é você quem decide. Uma pessoa de Cybersecurity pode fazer um site de conscientização, alguém de Dados pode criar uma aplicação, alguém de Front End pode montar um dashboard. Vale o que fizer mais sentido para o problema escolhido.
 
-| Área ou formato | Entrega |
-| --- | --- |
-| Desenvolvimento de aplicação | Aplicação funcional publicada na HostGator, código-fonte e README preenchido |
-| Dados | Dashboard, com documentação do problema, das fontes, do processo e dos resultados |
-| Cybersecurity | Estudo de caso ou solução de segurança que explique o problema analisado, o caminho da análise e como chegou às soluções propostas |
-| Outras áreas, incluindo rebranding | Entrega completa adequada à proposta, acompanhada da explicação do processo e dos resultados |
+Alguns exemplos de formato, sem limitar a eles: aplicação web, site, dashboard, automação, API, estudo de caso, solução de segurança, rebranding ou campanha.
 
-Use o [template de README](../templates/README-projeto.md) para documentar seu projeto. Nas seções sobre funcionalidades, execução e testes, descreva o equivalente aplicável à sua entrega: por exemplo, como abrir o dashboard ou consultar e reproduzir a análise do estudo de caso.
+O projeto deve estar completo dentro da proposta escolhida. Toda entrega precisa:
 
-Vídeos, slides e outros materiais podem complementar a entrega e justificar por que você escolheu o projeto.
+- explicar qual problema você escolheu, para quem ele importa e como sua entrega contribui para enfrentá-lo;
+- estar documentada com o [template de README](../templates/README-projeto.md) e com as quatro perguntas respondidas, incluindo o pitch;
+- incluir a bibliografia com as fontes usadas.
 
-## Sugestões por área
+Nas seções do README sobre funcionalidades, execução e testes, descreva o equivalente para o seu formato: por exemplo, como abrir o dashboard ou como consultar e reproduzir a análise.
 
-Se precisar de inspiração, explore as [sugestões de projetos por área](../sugestões/README.md), com ideias para Front End, Back End, Full Stack, Dados, DevOps, Cloud, Cybersecurity, Automação, IA e UX/UI e rebranding.
+Slides e outros materiais podem complementar a entrega e justificar por que você escolheu o projeto.
 
-**São apenas sugestões: você não precisa escolher nem se basear em nenhuma delas.** Pode propor outro projeto relacionado à Segurança Pública. Os exemplos não acrescentam requisitos nem critérios de avaliação às regras do evento.
+## Sugestões de projetos
+
+Se precisar de inspiração, explore as [sugestões de projetos](../sugestões/README.md), com ideias organizadas por área: Front End, Back End, Full Stack, Dados, DevOps, Cloud, Cybersecurity, Automação, IA e UX/UI e rebranding.
+
+**São apenas sugestões: você não precisa escolher nem se basear em nenhuma delas.** Pode usar ideias de qualquer área, não só da sua, ou propor outro projeto relacionado à Segurança Pública. Os exemplos não acrescentam requisitos nem critérios de avaliação às regras do evento.
 
 ## Tecnologias e hospedagem
 
 Você tem liberdade para escolher as tecnologias. É permitido usar bibliotecas, templates e IA.
 
-Quando a entrega for uma aplicação, ela deve ser publicada na **HostGator**, utilizando a hospedagem que o participante já possui.
+Quando a entrega for uma **aplicação ou um site**, ele deve ser publicado na **HostGator**, utilizando a hospedagem que o participante já possui. Outros formatos, como dashboard, estudo de caso ou rebranding, não precisam de hospedagem, mas devem estar acessíveis para consulta.
 
 ## Dados
 
@@ -39,7 +40,7 @@ Quando a entrega for uma aplicação, ela deve ser publicada na **HostGator**, u
 
 ## Fontes de dados e APIs para pesquisa
 
-Estas referências foram indicadas pela organização como pontos de partida para pesquisa. **O uso é opcional**: você pode buscar outras fontes públicas relacionadas ao tema. A lista não acrescenta sugestões de projetos nem altera o limite de três sugestões por área.
+Estas referências foram indicadas pela organização como pontos de partida para pesquisa. **O uso é opcional**: você pode buscar outras fontes públicas relacionadas ao tema.
 
 **A disponibilidade pública de uma fonte não autoriza usar dados pessoais no evento.** Confira os campos e selecione apenas conteúdos sem dados pessoais antes de integrar uma fonte ao projeto. A inclusão nesta lista não significa que todos os dados de cada serviço são adequados à competição.
 
@@ -69,10 +70,12 @@ Explique como a solução trata indisponibilidade, respostas vazias e mudanças 
 
 ### Limites desta lista
 
-Esta lista reúne referências para exploração; não representa teste completo das APIs ou garantia de disponibilidade. O catálogo do RJ não pôde ser inspecionado pela ferramenta de consulta nesta revisão; seus conjuntos e condições de acesso devem ser conferidos diretamente no portal. As instruções das fontes podem mudar.
+Esta lista reúne referências para exploração; não representa teste completo das APIs ou garantia de disponibilidade. Os conjuntos de dados e as condições de acesso de cada fonte devem ser conferidos diretamente no portal correspondente. As instruções das fontes podem mudar.
 
 ## Documentação do projeto
 
-Use o [template de README](../templates/README-projeto.md) como apresentação do projeto e copie o [template de perguntas](../templates/perguntas-projeto.md) para `docs/perguntas-projeto.md` no seu projeto. Responda nesse documento às dez perguntas obrigatórias e mantenha o link para ele no README. As respostas devem permitir que a organização compreenda o projeto pela leitura da documentação, antes de explorar os demais materiais.
+Use o [template de README](../templates/README-projeto.md) como apresentação do projeto e copie o [template de perguntas](../templates/perguntas-projeto.md) para `docs/perguntas-projeto.md` no seu projeto. Responda nesse documento às quatro perguntas obrigatórias (motivação, impacto social, funcionamento e pitch) e mantenha o link para ele no README. As respostas devem permitir que a organização compreenda o projeto pela leitura da documentação, antes de explorar os demais materiais.
+
+O pitch pode ser um **vídeo de até 1 minuto e meio** ou um **descritivo completo com prints**.
 
 A entrega também deve incluir uma **bibliografia** com as fontes dos tópicos, dados e informações apresentados. Utilize a seção de [bibliografia do template](../templates/perguntas-projeto.md#bibliografia) e associe as afirmações às respectivas referências ao longo do texto.

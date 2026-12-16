@@ -1,12 +1,13 @@
 # [Nome do projeto]
 
-> Modelo de README: copie este arquivo para README.md na raiz do seu projeto e copie o modelo complementar para docs/perguntas-projeto.md. Preencha os campos com informações reais e remova as orientações antes de entregar. As respostas às dez perguntas ficam no documento complementar. Depois de copiar, ajuste o link da seção “Documentação complementar” para `docs/perguntas-projeto.md`.
+> Modelo de README: copie este arquivo para README.md na raiz do seu projeto e copie o modelo complementar para docs/perguntas-projeto.md. Preencha os campos com informações reais e remova as orientações antes de entregar. As respostas às quatro perguntas ficam no documento complementar. Depois de copiar, ajuste o link da seção "Documentação complementar" para `docs/perguntas-projeto.md`.
 
 **Hackathon de Natal — Papo de Dev RJ · 2026**  
 **Tema:** Segurança Pública  
 **Participante:** [Seu nome]  
 **Área de atuação:** [Sua área]  
-**Formato da entrega:** [Aplicação, dashboard, estudo de caso ou outro formato]  
+**Formato da entrega:** [Aplicação, site, dashboard, estudo de caso, campanha ou outro formato]  
+**Pitch:** [Link do vídeo de até 1min30 ou "descritivo no documento complementar"]  
 **Perfil para divulgação em caso de premiação:** [Link do perfil]
 
 ## Sobre o projeto
@@ -15,7 +16,7 @@
 
 ## Acesso à entrega
 
-[Inclua o link da aplicação na HostGator, do dashboard, do estudo de caso ou a indicação dos arquivos da entrega.]
+[Inclua o link da aplicação ou do site na HostGator, do dashboard, do estudo de caso ou a indicação dos arquivos da entrega.]
 
 **Código-fonte, quando aplicável:** [Link]
 
@@ -23,11 +24,11 @@
 
 **Identificação da versão:** [Link do commit ou identificação da versão dos arquivos]
 
-[Identifique a versão que acompanha o primeiro e-mail de submissão. Ela deve corresponder à aplicação e aos materiais apresentados. Preserve a entrega após o envio e mantenha o repositório acessível à organização de 21 a 24/12/2026, inclusive.]
+[Identifique a versão que acompanha o primeiro e-mail de submissão. Ela deve corresponder à aplicação e aos materiais apresentados. Preserve a entrega após o envio e mantenha o repositório acessível à organização de 21 a 25/12/2026, inclusive.]
 
 ## Funcionalidades e resultados
 
-[Liste as funcionalidades implementadas ou os principais resultados da entrega, conforme sua área.]
+[Liste as funcionalidades implementadas ou os principais resultados da entrega, conforme o formato escolhido.]
 
 ## Tecnologias utilizadas
 
@@ -53,11 +54,12 @@
 README.md
 docs/
   perguntas-projeto.md
+  imagens/        (opcional, para os prints do pitch)
 ```
 
 ## Documentação complementar
 
-Consulte o documento de [entendimento do projeto](perguntas-projeto.md), com as respostas às dez perguntas obrigatórias sobre o problema, a proposta, o processo e os resultados, além da bibliografia com as fontes que fundamentam as informações apresentadas.
+Consulte o documento de [entendimento do projeto](perguntas-projeto.md), com as respostas às quatro perguntas obrigatórias (motivação, impacto social, funcionamento e pitch), além da bibliografia com as fontes que fundamentam as informações apresentadas.
 
 ## Limitações e próximos passos
 
@@ -65,4 +67,4 @@ Consulte o documento de [entendimento do projeto](perguntas-projeto.md), com as 
 
 ## Materiais complementares — opcional
 
-[Inclua links de vídeo, slides ou outros materiais de apoio. Remova esta seção se não houver materiais.]
+[Inclua links de slides ou outros materiais de apoio. Remova esta seção se não houver materiais.]

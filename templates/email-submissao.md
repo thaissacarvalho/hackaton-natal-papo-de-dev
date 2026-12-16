@@ -27,26 +27,26 @@ Perfil para divulgação em caso de premiação: [Link do perfil]
 
 PROJETO
 Nome: [Nome do projeto]
-Formato da entrega: [Aplicação, dashboard, estudo de caso ou outro formato]
+Formato da entrega: [Aplicação, site, dashboard, estudo de caso, campanha ou outro formato]
 Resumo: [Explique brevemente o problema e sua proposta]
 
 ENTREGA
 Acesso ao projeto: [Link ou nome do arquivo anexado]
 Versão entregue: [Link do commit ou identificação da versão dos arquivos]
-README de apresentação do projeto: [Link ou nome do arquivo anexado]
-Documento docs/perguntas-projeto.md com as dez perguntas respondidas: [Link ou nome do arquivo anexado]
+README de apresentação do projeto: [Link]
+Documento docs/perguntas-projeto.md com as quatro perguntas respondidas: [Link]
+Pitch: [Link do vídeo de até 1min30 ou "descritivo com prints no documento complementar"]
 Bibliografia: [Link para a seção de bibliografia do documento complementar]
 Código-fonte, quando aplicável: [Link]
-Aplicação na HostGator, quando aplicável: [Link]
+Aplicação ou site na HostGator, quando aplicável: [Link]
 Instruções de acesso: [Como consultar a entrega]
 Configuração e variáveis de ambiente, quando aplicável: [Link da documentação ou do .env.example, sem credenciais reais]
 
 MATERIAIS COMPLEMENTARES — OPCIONAIS
-Vídeo: [Link, arquivo ou “Não incluído”]
-Slides: [Link, arquivo ou “Não incluído”]
-Outros materiais: [Links, arquivos ou “Não incluído”]
+Slides: [Link, arquivo ou "Não incluído"]
+Outros materiais: [Links, arquivos ou "Não incluído"]
 
-Revisei os materiais e estou ciente de que, após este envio, não poderei reenviar o projeto. Estou ciente de que vale o primeiro e-mail recebido e de que alterações na entrega após este envio resultam em desclassificação. Manterei a versão preservada e o repositório acessível de 21 a 24/12/2026.
+Revisei os materiais e estou ciente de que, após este envio, não poderei reenviar o projeto. Estou ciente de que vale o primeiro e-mail recebido e de que alterações na entrega após este envio resultam em desclassificação. Manterei a versão preservada e o repositório acessível de 21 a 25/12/2026.
 
 Obrigado(a),
 [Seu nome]
